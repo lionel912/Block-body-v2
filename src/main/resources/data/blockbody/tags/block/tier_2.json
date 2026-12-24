@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:iron_block",
+    "minecraft:gold_block",
+    "minecraft:copper_block",
+    "minecraft:lapis_block",
+    "minecraft:redstone_block",
+    "minecraft:amethyst_block",
+    "minecraft:iron_ore",
+    "minecraft:gold_ore",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:deepslate_gold_ore"
+  ]
+}
